@@ -1,0 +1,24 @@
+{
+  "name": "Roda Nama",
+  "short_name": "Roda Nama",
+  "description": "Roda putar untuk mengundi nama atau angka secara acak.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#dff1ee",
+  "theme_color": "#17324a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
